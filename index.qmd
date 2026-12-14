@@ -32,7 +32,7 @@ In response to inadequate governmental support and institutional failures in sea
 
 ## Data and Methods
 
-Summary Statistics for the Primary Dataset {#tbl-data}
+#### Summary Statistics for the Primary Dataset 
 
 This project utilizes the U.S. Supreme Court oral argument corpus from ConvoKit, a conversational analysis toolkit developed to support the study of social interactions and language use. The corpus contains transcripts of Supreme Court oral arguments spanning multiple decades, providing an opportunity to examine how judicial discourse has evolved over time. Oral arguments offer an important source of data for understanding the relationship between legal reasoning, constitutional interpretation, and the broader social and political issues brought before the Court. Unlike written judicial opinions, oral argument transcripts capture the interactions between justices and attorneys, revealing how legal questions are framed, challenged, and discussed during judicial proceedings.
 
