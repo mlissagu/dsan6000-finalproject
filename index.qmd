@@ -1,7 +1,11 @@
 ---
 title: "Are there shifts in Supreme Court discussion topics over time?" author:
 
-name: Melissa Lima affiliation: Georgetown University email: ml2275@georgetown.edu corresponding: true abstract: | According to Human Rights Watch, Mexico's official registry recorded more than 130,000 missing and disappeared individuals in 2025, including cases dating back to 1952 [@hrw2026mexico]. During the late 1960s and throughout the Cold War, Mexico's Guerra Sucia (Dirty War) was characterized by state-sponsored repression, forced disappearances, and extrajudicial executions. These practices included the use of so-called "death flights," through which individuals detained by state authorities were forcibly disappeared as part of a broader counterinsurgency strategy designed to suppress political opposition and revolutionary movements [@doyle_dorfman2024].
+name: Melissa Lima 
+affiliation: Georgetown University 
+email: ml2275@georgetown.edu 
+corresponding: true 
+abstract: | According to Human Rights Watch, Mexico's official registry recorded more than 130,000 missing and disappeared individuals in 2025, including cases dating back to 1952 [@hrw2026mexico]. During the late 1960s and throughout the Cold War, Mexico's Guerra Sucia (Dirty War) was characterized by state-sponsored repression, forced disappearances, and extrajudicial executions. These practices included the use of so-called "death flights," through which individuals detained by state authorities were forcibly disappeared as part of a broader counterinsurgency strategy designed to suppress political opposition and revolutionary movements [@doyle_dorfman2024].
 
 The phenomenon of forced disappearance escalated with the onset of the War on Drugs in 2006, with clandestine graves continuing to be uncovered across the country. The 2014 disappearance of 43 student teachers from Ayotzinapa, Guerrero, exposed the collusion between state institutions, local authorities, and organized criminal groups, further demonstrating the complexities of establishing accountability for enforced disappearances in Mexico [@ayotzinapa2022].
 
