@@ -45,6 +45,7 @@ By combining the breadth of the corpus with longitudinal topic modeling, this pr
 :::: {layout-align="center"}
 ![](./images/image.png){#fig-csapp}
 The decade-level distribution of the Supreme Court corpus reveals changes in conversational activity and speaker participation from the 1950s through the 2010s. The 1960s had the highest volume of activity. The 2010s had the lowest recorded activity. These patterns suggest that Supreme Court conversational activity was most extensive during the 1960s and 1970s, followed by a gradual decline in the volume of recorded discourse in subsequent decades.
+::::
 
 :::: {layout-align="center"}
 ![](./images/output.png){#fig-sp}
@@ -53,6 +54,8 @@ The top 15 speakers highlights the individuals who contributed the most utteranc
 > Byron White: Served on the Supreme
 > Court from 1962 to 1993, approximately 31 years.
 > Ruth Bader Ginsburg: Served from 1993 to 2020, approximately 27 years.
+::::
+
 
 For the purposes of this study, the corpus will be used to investigate the prevalence and distribution of topics across time. LDA will assign probabilistic topic distributions to the selected textual documents, allowing individual conversations to contain varying proportions of multiple themes rather than being restricted to a single topic. The resulting topic distributions can then be aggregated by year or another relevant temporal unit to identify changes in thematic prominence. This approach provides a way to investigate whether certain legal and constitutional themes become more prominent during particular historical periods.
 
